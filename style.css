@@ -1,0 +1,164 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #a9a9a9;   /* same grey background */
+  font-family: 'Playfair Display', serif; /* elegant serif font */
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 10px 30px;
+  position: sticky;
+  top: 0;
+}
+
+.nav-logo {
+  font-weight: 600;
+  font-size: 22px;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: red;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1.4;
+  color: #f7eaea; /* light pinkish white like the screenshot */
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 17px;
+  font-weight: 400;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+.btn {
+  display: inline-block;
+  background-color: red;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  margin-bottom: 30px;
+}
+
+.btn:hover {
+  background-color: darkred;
+}
+
+/* Image */
+.image-container {
+  display: flex;
+  justify-content: center;
+}
+
+.image-container img {
+  width: 100%;
+  max-width: 1200px;   /* makes the image larger */
+  border-radius: 10px;
+  display: block;
+}
+/* Footer */
+.footer {
+  background-color: #000;   /* Black footer */
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 30px;
+}
+
+.footer p {
+  color: #fff;
+  font-size: 18px;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+}
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;              /* space between logo and text */
+}
+
+.nav-logo img {
+  height: 50px;          /* adjust as needed */
+  width: auto;
+  display: block;
+}
+
+.site-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 500;
+  color: #000;
+  white-space: nowrap;    /* prevents breaking into 2 lines */
+}
+.about-section {
+  background-color: #f2f2f2;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #000;
+}
+
+.team-members {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  color: black;
+}
+
+.member {
+  background-color: #fff;
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.member:hover {
+  transform: translateY(-5px);
+}
